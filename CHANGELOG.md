@@ -3,3 +3,7 @@
 ## 0.1.0 — 2026-11-28
 - Initial single-event meetup page: date options (Dec 11 / 12), time TBD with NY + Japan time, address placeholder with Google Maps embed when set, directions + add-to-calendar buttons.
 - Config in `src/data/event.ts`; static export deployed to Netlify.
+
+## 0.2.0 — 2026-11-27
+- RSVP form (name, email, how we know each other) saving to Google Sheets via Apps Script.
+- RSVPs go through a Netlify function at `/api/rsvp` (`netlify/functions/rsvp.mts`) instead of the browser calling Apps Script directly. The function surfaces Google's error text in `detail` when the script replies with HTML.

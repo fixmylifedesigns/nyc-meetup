@@ -20,7 +20,7 @@ export type MeetupEvent = {
   address: string | null;
   /** Extra info: what to bring, dress code, who's coming, etc. */
   notes: string[];
-  /** Google Apps Script web app URL for RSVPs. */
+  /** Where the RSVP form posts (the /api/rsvp Netlify function). */
   rsvpEndpoint: string | null;
 };
 
@@ -34,7 +34,7 @@ export const event: MeetupEvent = {
   placeName: null,
   address: null,
   notes: [],
-  // Google Apps Script web app URL (ends in /exec). Null = RSVP button disabled.
-  rsvpEndpoint:
-    "https://script.google.com/macros/s/AKfycbytAM6cKNtvXpnswlY2juXeXgqrzs3VoDVM2kRIV0Wpn9weG0BZpZ9UrXz7KjHr1dA/exec",
+  // Netlify function that forwards to the Google Apps Script (see netlify/functions/rsvp.mts).
+  // Null = RSVP button disabled.
+  rsvpEndpoint: "/api/rsvp",
 };
