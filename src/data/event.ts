@@ -35,5 +35,6 @@ export const event: MeetupEvent = {
   address: null,
   notes: [],
   // Google Apps Script web app URL (ends in /exec). Null = RSVP button disabled.
-  rsvpEndpoint: null,
+  rsvpEndpoint:
+    "https://script.google.com/macros/s/AKfycbytAM6cKNtvXpnswlY2juXeXgqrzs3VoDVM2kRIV0Wpn9weG0BZpZ9UrXz7KjHr1dA/exec",
 };
