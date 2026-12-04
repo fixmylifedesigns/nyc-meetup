@@ -7,3 +7,7 @@
 ## 0.2.0 — 2026-11-27
 - RSVP form (name, email, how we know each other) saving to Google Sheets via Apps Script.
 - RSVPs go through a Netlify function at `/api/rsvp` (`netlify/functions/rsvp.mts`) instead of the browser calling Apps Script directly. The function surfaces Google's error text in `detail` when the script replies with HTML.
+
+## 0.3.0 — 2026-12-04
+- Date confirmed: Friday, Dec 11, 2026.
+- Venue set: Nurse Bettie Cocktail Bar, 106 Norfolk St, New York, NY 10002 (Lower East Side) — map + directions now live. Time still TBD.

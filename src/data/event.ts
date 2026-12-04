@@ -28,11 +28,11 @@ export const event: MeetupEvent = {
   title: "NYC Meetup",
   subtitle: "Let's link up in New York — details coming soon.",
   dateOptions: ["2026-12-11", "2026-12-12"],
-  confirmedDate: null,
+  confirmedDate: "2026-12-11",
   time: null,
   durationHours: 3,
-  placeName: null,
-  address: null,
+  placeName: "Nurse Bettie Cocktail Bar",
+  address: "106 Norfolk St, New York, NY 10002",
   notes: [],
   // Netlify function that forwards to the Google Apps Script (see netlify/functions/rsvp.mts).
   // Null = RSVP button disabled.
