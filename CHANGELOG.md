@@ -11,3 +11,6 @@
 ## 0.3.0 — 2026-12-04
 - Date confirmed: Friday, Dec 11, 2026.
 - Venue set: Nurse Bettie Cocktail Bar, 106 Norfolk St, New York, NY 10002 (Lower East Side) — map + directions now live. Time still TBD.
+
+## 0.4.0 — 2026-12-04
+- `/guests` host page: password-protected list of RSVPs read from the Google Sheet via a new Netlify function (`/api/guests`) and an Apps Script `doGet` (`apps-script/guests.gs`). Not indexed by search engines.

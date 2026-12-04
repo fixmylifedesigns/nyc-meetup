@@ -143,3 +143,10 @@ h1 {
 .rsvp-done p { margin: 8px 0 0; font-weight: 600; }
 
 .foot { text-align: center; color: #50535c; font-size: 12px; margin-top: 28px; }
+
+/* /guests */
+.guest { padding: 16px 20px; margin-bottom: 10px; }
+.guest-name { font-size: 18px; font-weight: 700; margin: 0 0 4px; }
+.guest-email { color: var(--taxi); font-size: 14px; text-decoration: none; word-break: break-all; }
+.guest-rel { margin: 8px 0 0; line-height: 1.5; }
+.guest .muted { margin-top: 8px; font-size: 12px; }

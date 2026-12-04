@@ -22,6 +22,12 @@ RSVPs: the form posts to `/api/rsvp` (`netlify/functions/rsvp.mts`), which forwa
 
 When both date and time are set, Google Calendar / .ics buttons appear.
 
+## Guest list (`/guests`)
+
+Host-only page that lists everyone who RSVP'd, read live from the Google Sheet ("Friends Hangout – RSVP", tab `RSVP`). It asks for a password, posts it to `/api/guests` (`netlify/functions/guests.mts`), which calls the Apps Script `doGet?action=list&key=…`. The script checks the password and returns the rows.
+
+One-time setup: paste `apps-script/guests.gs` into the same Apps Script project as the RSVP `doPost`, set `GUESTS_KEY` to your password, then **Deploy → Manage deployments → edit → New version** so the existing `/exec` URL picks it up.
+
 ## Local dev
 
 ```bash
