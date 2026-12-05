@@ -37,8 +37,9 @@ export default async (req: Request) => {
   }
 
   const text = await res.text();
+  let data: { success?: boolean; guests?: unknown };
   try {
-    return json(JSON.parse(text));
+    data = JSON.parse(text);
   } catch {
     // HTML reply = the script has no doGet yet, or it wasn't redeployed.
     console.error(`Guests proxy: non-JSON reply (HTTP ${res.status})`);
@@ -50,6 +51,19 @@ export default async (req: Request) => {
       502,
     );
   }
+
+  // A "success" with no guests array means some other doGet answered (an old
+  // one in the project, or the web app wasn't redeployed with guests.gs).
+  if (data.success && !Array.isArray(data.guests)) {
+    return json(
+      {
+        success: false,
+        message: "The Apps Script answered, but not with the guest list — remove any other doGet and deploy a New version.",
+      },
+      502,
+    );
+  }
+  return json(data);
 };
 
 export const config = { path: "/api/guests", method: "POST" };

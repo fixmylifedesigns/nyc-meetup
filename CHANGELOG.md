@@ -18,3 +18,6 @@
 ## 0.4.1 — 2026-12-05
 - Time set: 9:30 PM New York (add-to-calendar buttons now show).
 - Removed the Japan time from the page.
+
+## 0.4.2 — 2026-12-05
+- `/api/guests` now returns an error (instead of an empty list) when the Apps Script replies with success but no `guests` array — i.e. a different `doGet` answered.
