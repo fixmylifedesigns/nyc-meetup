@@ -14,3 +14,7 @@
 
 ## 0.4.0 — 2026-12-04
 - `/guests` host page: password-protected list of RSVPs read from the Google Sheet via a new Netlify function (`/api/guests`) and an Apps Script `doGet` (`apps-script/guests.gs`). Not indexed by search engines.
+
+## 0.4.1 — 2026-12-05
+- Time set: 9:30 PM New York (add-to-calendar buttons now show).
+- Removed the Japan time from the page.

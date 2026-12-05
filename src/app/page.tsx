@@ -40,12 +40,6 @@ export default function Home() {
             <span className="label">New York</span>
             <span className="value">{start ? formatTime(start, TZ.NY) : "Time TBD"}</span>
           </div>
-          <div>
-            <span className="label">Japan</span>
-            <span className="value">
-              {start ? `${formatTime(start, TZ.JP)} · ${formatShortDay(start, TZ.JP)}` : "—"}
-            </span>
-          </div>
         </div>
 
         {start && end && (

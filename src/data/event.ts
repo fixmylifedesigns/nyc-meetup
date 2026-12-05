@@ -29,7 +29,7 @@ export const event: MeetupEvent = {
   subtitle: "Let's link up in New York — details coming soon.",
   dateOptions: ["2026-12-11", "2026-12-12"],
   confirmedDate: "2026-12-11",
-  time: null,
+  time: "21:30",
   durationHours: 3,
   placeName: "Nurse Bettie Cocktail Bar",
   address: "106 Norfolk St, New York, NY 10002",
